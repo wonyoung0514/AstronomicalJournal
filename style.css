@@ -1,0 +1,860 @@
+
+@import url("https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css");
+@font-face {
+    font-family: 'Sacheonhanggong';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/2506-1@1.0/SacheonHangGong-Regular.woff2') format('woff2');
+    font-weight: normal;
+    font-display: swap;
+}
+
+:root {
+  --bg-main: #0b1020;
+  --accent: #37c7a5;
+  --accent-strong: #6a4bff;
+  --text-main: #111;
+  --text-on-dark: #ffffff;
+  --radius-lg: 24px;
+  --radius-md: 18px;
+  --shadow-soft: 0 18px 40px rgba(0, 0, 0, 0.25);
+  overflow-x: hidden;
+    --card-depth: 16px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+
+body {
+   font-family: 'Pretendard', 'Sacheonhanggong', sans-serif;
+  color: var(--text-main);
+  background: #121D2F;
+  line-height: 1.6;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+
+.navbar {
+  position: fixed;
+  top: 0;         
+  left: 0;         
+  width: 100%;
+  text-align: center;
+  background: transparent;
+  padding: 1.2rem 0;
+  z-index: 3;
+  background-color: #121D2F;
+}
+
+#nav-menu {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 3rem;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+#nav-menu li a {
+  color: #b8c6ff;
+  text-decoration: none;
+  font-weight: 500;
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+/* 밑줄 (기본 숨김) */
+#nav-menu li a::after {
+  content: '';
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: linear-gradient(90deg, #6a11cb, #2575fc);
+  transition: width 0.3s ease-in-out;
+  border-radius: 1px;
+}
+
+/* hover 시 밑줄 */
+#nav-menu li a:hover::after {
+  width: 100%;
+}
+
+/* active 시 밑줄 유지 */
+#nav-menu li a.active::after {
+  width: 100%;
+}
+
+/* active 시 글자색 */
+#nav-menu li a.active {
+  color: #ffffff;
+}
+
+
+h1, h2, h3 {
+  font-weight: 600;
+}
+
+p {
+  margin: 0;
+}
+
+/* 섹션 공통 기본 */
+.section {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 80px 0;
+  color: #111b2c;
+  position: relative;
+}
+
+.section-header {
+  width: 100%;
+  max-width: 1350px;
+  color: var(--text-on-dark);
+  margin-bottom: 24px;
+}
+
+.section-title {
+  font-size: 1.4rem;
+  text-transform: uppercase;
+  opacity: 0.9;
+}
+
+.section-subtitle {
+  font-size: 0.95rem;
+  opacity: 0.8;
+  margin-top: 4px;
+}
+
+/* 공통 패널 */
+.panel {
+  width: 1350px;
+  height: 724px;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-soft);
+  margin: 0 auto;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+
+
+/* HERO AREA */
+
+
+.hero-area {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+   margin-top: 69px;
+  overflow: visible; 
+  position: relative;
+  margin-bottom: 120px;
+}
+
+.hero-illustration {
+  width: 100%;
+  height: 100%; 
+  position: relative;
+}
+
+.Main-Illustration {
+  width: 100%;
+  height: 100%; 
+  object-fit: cover; 
+  overflow: visible; 
+  display: block;
+}
+
+/* hero-overlay 호버 */
+.Telescope-hero-overlay,
+.Book-hero-overlay,
+.Spacesuit-hero-overlay,
+.Star-hero-overlay,
+.Prism-hero-overlay {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  transition: filter 0.4s ease;
+  filter: drop-shadow(0 0 0 transparent);
+  cursor: pointer;
+}
+
+.Telescope-hero-overlay {
+  top: 62%;
+  left: 39%;
+  width: 35%;
+}
+
+.Book-hero-overlay {
+  top: 97%;
+  left: 53%;
+  width: 14%;
+}
+
+.Spacesuit-hero-overlay{
+  top: 70%;
+  left: 8%;
+  width: 18%;
+}
+
+.Star-hero-overlay{
+  top: 10%;
+  left: 59%;
+  width: 6%;
+}
+
+
+.Prism-hero-overlay{
+  top: 70%;
+  left: 86%;
+  width: 16%;
+}
+
+/* 호버 효과 공통 적용 */
+.Telescope-hero-overlay:hover,
+.Book-hero-overlay:hover,
+.Spacesuit-hero-overlay:hover,
+.Star-hero-overlay:hover,
+.Prism-hero-overlay:hover {
+  filter: drop-shadow(0 0 30px rgba(255, 255, 255, 0.8));
+  opacity: 1;
+}
+
+
+/*  SECTION 1 · PROFILE */
+.section--profile {
+  position: relative;
+}
+
+/* SECTION 1에도 회색 패널 추가 */
+.section--profile .section-inner {
+  background: #1d2e52;
+  width: 1350px;
+  height: 724px;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-soft);
+  display: flex;
+  overflow: hidden;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+.profile-file-wrapper {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -40%);
+  width: 1350px;
+  height: 724px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  pointer-events: none;
+}
+
+.profile-file {
+  width: 1300px;
+  height: auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transform: translateY(200px);
+  opacity: 0; 
+ overflow: visible; 
+  transition: all 1.2s ease;
+}
+
+
+.profile-file img {
+  max-width: 100%;      
+  height: auto;         
+  object-fit: contain;  
+  display: block;
+}
+
+.profile-file.animate {
+  transform: translateY(0);
+  opacity: 1;
+}
+
+
+/* SECTION 2 · CONSTELLATION */
+.constellation-panel {
+  background: #1d2e52;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+.constellation-star {
+  position: absolute;
+  width: 15px;
+  height: 15px;
+  border-radius: 50%;
+  background: white;
+  box-shadow: 0 0 10px rgba(245, 255, 252, 0.8);
+  animation: twinkle 3s infinite ease-in-out;
+  opacity: 0.8;
+}
+
+
+/* 별 그리기 */
+.constellation-star--large {
+  width: 60px;
+  height: 60px;
+  border-radius: 0; /* 둥근 모서리 제거 */
+  background: #f0dfff;
+  clip-path: polygon(
+    50% 0%,    /* 위쪽 꼭짓점 */
+    61% 35%,   /* 오른쪽 위 */
+    98% 35%,   /* 오른쪽 끝 */
+    68% 57%,   /* 오른쪽 아래 */
+    79% 91%,   /* 오른쪽 하단 */
+    50% 70%,   /* 아래 중앙 */
+    21% 91%,   /* 왼쪽 하단 */
+    32% 57%,   /* 왼쪽 아래 */
+    2% 35%,    /* 왼쪽 끝 */
+    39% 35%    /* 왼쪽 위 */
+  );
+  box-shadow: 0 0 15px #8d71a5;
+}
+
+.constellation-star--large { transform: scale(1.8); }
+.constellation-star--small { transform: scale(0.8); }
+
+
+
+
+
+.custom-tooltip {
+  position: absolute;
+  opacity: 0;
+  transform: scale(0.9);
+  transition: opacity 0.25s ease, transform 0.2s ease;
+  pointer-events: none;
+  z-index: 999;
+}
+
+.custom-tooltip.active {
+  opacity: 1;
+  transform: scale(1);
+}
+
+.tooltip-inner {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: rgba(20, 28, 55, 0.95);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 10px;
+  padding: 10px 14px;
+  box-shadow: 0 0 12px rgba(100, 120, 200, 0.4);
+}
+
+.tooltip-logo {
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+}
+
+.tooltip-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.tooltip-title {
+  color: #fff;
+  font-size: 14px;
+  margin: 0;
+  font-weight: 600;
+}
+
+.tooltip-desc {
+  color: #aab6ff;
+  font-size: 12px;
+  margin: 4px 0 0;
+}
+
+
+
+
+
+/* SECTION 3 · SPECTRUM RADIO */
+
+/* 카드 패널 */
+.radio-panel {
+  display: flex;
+  justify-content: center;
+  background-color: #1d2e52;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  padding: 60px 0;
+}
+
+/* 카드 */
+.radio-card {
+  width: 350px;
+  height: 550px;
+  perspective: 1000px;
+  position: relative;
+}
+
+/* 내부 회전 구조 */
+.radio-inner {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  transform-style: preserve-3d;
+  transition: transform 1s ease;
+}
+
+/* 클릭 시 회전 */
+.radio-card.flipped .radio-inner {
+  transform: rotateY(180deg);
+}
+
+/* 카드 면 공통 */
+.radio-front,
+.radio-back,
+.radio-spine {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  /* border-radius: 16px; */
+  backface-visibility: hidden;
+  overflow: hidden;
+  box-shadow: 0 10px 22px rgba(0, 0, 0, 0.12);
+}
+
+/* 앞면 */
+.radio-front {
+  transform: translateZ(10px);
+}
+
+.radio-front img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* 옆면 (두께 표현) */
+.radio-spine {
+  position: absolute;
+  width: 16px; /* 카드 두께 */
+  height: 100%;
+  left: 0;
+  top: 0;
+  background:#B0B0DE;
+  transform-origin: left center; /* 회전축을 왼쪽으로 고정 */
+  transform: rotateY(-90deg) translateX(-10px) translateZ(0);
+}
+
+
+/* 뒷면 */
+.radio-back {
+  background: #B0B0DE;
+  transform: rotateY(180deg) translateZ(10px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+  padding: 24px 25px 24px;
+}
+
+/* 기존 카드 구성 유지 */
+.radio-cover {
+  width: 300px;
+  height: 300px;
+  /* border-radius: 14px; */
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.radio-cover img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 14px;
+}
+
+
+/* .radio-meta 안의 span만 지정 */
+.radio-meta span {
+  font-family: 'Sacheonhanggong'; 
+  font-size: 1.2rem;               
+  font-weight: 600;                
+  color: #000000;                 
+  text-align: center;              
+  display: block;                  
+  width: 100%;                     
+  letter-spacing: 0.05em;          
+}
+
+
+.radio-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 0.9rem;
+  width: 100%;
+  color: #222;
+}
+
+.radio-controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  font-size: 1rem;
+  width: 100%;
+  color: #444;
+  cursor: pointer;
+}
+
+.radio-wave {
+  width: 100%;
+  height: 120px;
+  overflow: hidden;
+  border-radius: 8px;
+  background: #B0B0DE;
+  position: relative;
+}
+
+
+
+
+/* SECTION 4 · SKY WINDOW */
+.section--sky {
+  position: relative;
+  overflow: hidden;
+}
+
+
+.sky-panel {
+  background: #1d2e52 ;
+  position: relative;
+  overflow: hidden;
+  z-index: 0;
+}
+
+/* 별 기본 스타일 */
+.star {
+  position: absolute;
+  width: 2px;
+  height: 2px;
+  background: white;
+  border-radius: 50%;
+  opacity: 0.8;
+  animation: twinkle 3s infinite ease-in-out;
+  z-index: 0; /* 구름보다 뒤 */
+}
+
+@keyframes twinkle {
+  0%, 100% { opacity: 0.2; transform: scale(0.8); }
+  50% { opacity: 1; transform: scale(1.3); }
+}
+
+/* 구름 레이어 */
+.cloud-layer {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+    z-index: 2;
+}
+
+.cloud {
+  position: absolute;
+  display: block;
+  pointer-events: none; /* 기본적으로 클릭 불가 */
+}
+
+.cloud img {
+  position: relative;
+  width: 100%;
+  height: auto;
+  display: block;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.cloud canvas {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  cursor: crosshair;
+  pointer-events: auto; /* 캔버스에서만 드로잉 */
+  z-index: 2;
+}
+
+.section--sky,
+.cloud-layer,
+.cloud,
+.cloud canvas {
+  user-select: none;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+}
+
+
+
+
+
+
+
+
+
+
+
+.sky-panel {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 28px;
+}
+
+/* 오로라 영역 */
+.aurora-panel {
+  position: relative;
+  display: flex;
+  justify-content: center;  
+  align-items: center;
+  overflow: hidden;         
+  height: 80vh;             
+  margin-top: 2rem;         
+  border-radius: 20px;      
+  background: transparent;  
+}
+
+
+@keyframes aurora-1 {
+  0%   { transform: translate(-50%, -50%) rotate(15deg) translateX(-80vw) translateY(-20vh) scale(1); opacity: 0.6; }
+  25%  { transform: translate(-50%, -50%) rotate(25deg) translateX(40vw) translateY(10vh) scale(1.2); opacity: 0.9; }
+  50%  { transform: translate(-50%, -50%) rotate(10deg) translateX(60vw) translateY(30vh) scale(0.9); opacity: 0.7; }
+  75%  { transform: translate(-50%, -50%) rotate(35deg) translateX(-30vw) translateY(50vh) scale(1.3); opacity: 0.85; }
+  100% { transform: translate(-50%, -50%) rotate(15deg) translateX(-80vw) translateY(-20vh) scale(1); opacity: 0.6; }
+}
+
+@keyframes aurora-2 {
+  0%   { transform: translate(-50%, -50%) rotate(-25deg) translateX(80vw) translateY(-10vh) scale(1.1); opacity: 0.7; }
+  25%  { transform: translate(-50%, -50%) rotate(-15deg) translateX(-30vw) translateY(20vh) scale(1.3); opacity: 0.9; }
+  50%  { transform: translate(-50%, -50%) rotate(-35deg) translateX(-60vw) translateY(-30vh) scale(0.9); opacity: 0.8; }
+  75%  { transform: translate(-50%, -50%) rotate(-10deg) translateX(50vw) translateY(40vh) scale(1.4); opacity: 0.85; }
+  100% { transform: translate(-50%, -50%) rotate(-25deg) translateX(80vw) translateY(-10vh) scale(1.1); opacity: 0.7; }
+}
+
+@keyframes aurora-3 {
+  0%   { transform: translate(-50%, -50%) rotate(40deg) translateX(-60vw) translateY(60vh) scale(1.2); opacity: 0.65; }
+  25%  { transform: translate(-50%, -50%) rotate(50deg) translateX(20vw) translateY(-20vh) scale(1.4); opacity: 0.9; }
+  50%  { transform: translate(-50%, -50%) rotate(30deg) translateX(70vw) translateY(-50vh) scale(1.1); opacity: 0.8; }
+  75%  { transform: translate(-50%, -50%) rotate(45deg) translateX(-40vw) translateY(30vh) scale(1.5); opacity: 0.85; }
+  100% { transform: translate(-50%, -50%) rotate(40deg) translateX(-60vw) translateY(60vh) scale(1.2); opacity: 0.65; }
+}
+
+/* 오로라 기본 설정 */
+.colour-1,
+.colour-2,
+.colour-3 {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 1px;
+  height: 1px;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  opacity: 0.75;
+  filter: blur(80px);
+  mix-blend-mode: screen;
+  z-index: 0;
+}
+
+/* 개별 오로라 설정 */
+.colour-1 {
+  box-shadow: 0 0 45vmax 45vmax purple;
+  animation: hueRotate 10s linear infinite, colour-1 19s linear infinite;
+}
+
+.colour-2 {
+  box-shadow: 0 0 45vmax 45vmax blue;
+  animation: hueRotate 15s linear infinite, colour-2 25s linear infinite;
+}
+
+.colour-3 {
+  box-shadow: 0 0 45vmax 45vmax red;
+  animation: hueRotate 20s linear infinite, colour-3 15s linear infinite;
+}
+
+
+ 
+.colour-1 { animation: aurora-1 19s ease-in-out infinite alternate; }
+.colour-2 { animation: aurora-2 25s ease-in-out infinite alternate; }
+.colour-3 { animation: aurora-3 15s ease-in-out infinite alternate; }
+
+
+
+.section-aurora-emotion {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+/* 오로라가 다른 패널 밑으로 깔리지 않게 */
+.colour-1, .colour-2, .colour-3 {
+  z-index: 0; 
+}
+
+
+
+
+/* 팔레트 UI */
+.scoreArea {
+  position: absolute;
+  bottom: -30%;           
+  right: -20%;         
+  transform: translate(-50%, -50%) scale(0.6);
+  width: 30%;
+  height: 45%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border-radius: 20px;
+  padding: 20px;
+  z-index: 10;
+  gap: 10px;
+  background: rgba(20, 28, 55, 0.95);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  box-shadow: 0 0 12px rgba(100, 120, 200, 0.4);
+}
+
+.scoreArea h3,
+.scoreArea h4{
+  color: #aab6ff;
+}
+
+/* 컬러선택 영역 */
+#colorPicker {
+    position: absolute;
+    bottom: 100px;
+    right: 300px;
+    z-index: 3;
+}
+
+.color-pickers {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 15px;
+  justify-content: center;
+}
+
+.color-pickers label {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: #aab6ff;
+  font-size: 14px;
+}
+
+input[type=color] {
+  width: 60px;
+  height: 40px;
+  border: none;
+  cursor: pointer;
+  background: none;
+}
+
+/* 팔레트 영역 */
+.palette {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.palette .swatch {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  cursor: pointer;
+  border: 2px solid #aab6ff;
+  transition: transform 0.2s;
+}
+.palette .swatch:hover {
+  transform: scale(1.15);
+}
+
+.btn_submit {
+  width: 200px;
+  height: 45px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  border: 2px solid #aab6ff;;
+  color: #aab6ff;;
+  background: transparent;
+  cursor: pointer;
+  border-radius: 6px;
+  transition: background 0.3s;
+}
+.btn_submit:hover {
+  background: rgba(0, 0, 0, 0.2)
+}
+
+
+
+
+
+
+
+#fade-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: #000;
+  opacity: 0;
+  transition: opacity 0.6s ease;
+  z-index: 9999;
+  pointer-events: none; 
+}
+
+#fade-overlay.active {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+
+
+.site-footer {
+  background-color: #3f3f3f; 
+  color: #c1c1c1;           
+  text-align: center;       
+  font-size: 1rem;
+  font-family: "Pretendard", sans-serif;
+  padding: 30px 0;         
+  position: relative;
+  z-index: 10;
+}

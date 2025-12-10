@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>AstronomicalJournal</title>
+        <link rel="stylesheet" href="style.css"/>
+    </head>
+    <body>
+
+        <nav class="navbar">
+            <ul id="nav-menu">
+                <li>
+                    <a href="#profile">My Profile</a>
+                </li>
+                <li>
+                    <a href="#constellation">Constellation of Me</a>
+                </li>
+                <li>
+                    <a href="#spectrum-radio">Spectrum Radio</a>
+                </li>
+                <li>
+                    <a href="#sky-window">Sky Window</a>
+                </li>
+                <li>
+                    <a href="#aurora-emotion">Aurora Emotion</a>
+                </li>
+            </ul>
+        </nav>
+
+        <!-- 일러스트 들어가는 영역 -->
+        <section id="hero" class="hero-area">
+            <div class="hero-illustration">
+                <img src="img/Main.jpg" class="Main-Illustration" alt="Main Illustration">
+                <img
+                    src="img/Telescope_Hover.png"
+                    class="Telescope-hero-overlay"
+                    data-target="constellation"
+                    alt="Telescope"/>
+
+                <img
+                    src="img/Book_Hover.png"
+                    class="Book-hero-overlay"
+                    data-target="profile"
+                    alt="Book"/>
+
+                <img
+                    src="img/Spacesuit_Hover.png"
+                    class="Spacesuit-hero-overlay"
+                    data-target="spectrum-radio"
+                    alt="Spacesuit"/>
+
+                <img
+                    src="img/Star_Hover.png"
+                    class="Star-hero-overlay"
+                    data-target="sky-window"
+                    alt="Star"/>
+
+                <img
+                    src="img/Prism_Hover.png"
+                    class="Prism-hero-overlay"
+                    data-target="aurora-emotion"
+                    alt="Prism"/>
+            </div>
+        </section>
+
+        <div id="fade-overlay"></div>
+
+        <main class="page-inner">
+            <!-- SECTION 1 · My Profile -->
+            <section id="profile" class="section section--profile">
+                <div class="section-header">
+                    <h2 class="section-title">Section 1 · My Profile</h2>
+                    <p class="section-subtitle"></p>
+                </div>
+
+                <div class="section-inner">
+                    <!-- 배경 이미지 패널 -->
+                    <div class="panel profile-panel"></div>
+
+                    <!-- 패널 위에 떠서 애니메이션되는 파일 -->
+                    <div class="profile-file-wrapper">
+                        <div class="profile-file">
+                            <img src="img/MyProfile.png">
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- SECTION 2: Tag Constellation -->
+        <section id="constellation" class="section section--constellation">
+            <div class="section-header">
+                <h2 class="section-title">Section 2 · CONSTELLATION OF ME</h2>
+                <p class="section-subtitle"></p>
+            </div>
+
+            <div class="panel constellation-panel">
+                <div class="constellation-canvas">
+
+                    <div
+                        class="constellation-star constellation-star--large"
+                        style="top: 15%; left: 25%;"
+                        data-skill="React"
+                        data-desc="React의 useState와 컴포넌트 기반 설계를 활용해 동적인 UI를 구축하고, 재사용 가능한 구조로 화면을 효율적으로 구성할 수 있습니다.
+                        filter, includes, useEffect를 통한 실시간 검색, 조건부 렌더링, localStorage 연동 등 사용자 인터랙션 중심의 기능을 구현할 수 있습니다.
+                        JSON 구조의 데이터와 props 전달 방식을 이해하여, 게시글 업로드·좋아요 토글·디테일 페이지 이동처럼 실제 웹 서비스에서 자주 쓰이는 기능 흐름을 전체적으로 구현할 수 있습니다."
+                        data-icon="img/React_Icon.png"></div>
+                    <div
+                        class="constellation-star constellation-star--small"
+                        style="top: 33%; left: 20%;"></div>
+                    <div
+                        class="constellation-star constellation-star--large"
+                        style="top: 45%; left: 40%;"
+                        data-skill="Adobe Premiere"
+                        data-desc="영상 소스를 컷 단위로 편집하고 자막 및 텍스트 요소를 삽입할 수 있습니다.
+                        배경음악과 효과음의 볼륨을 조정하여 전체 사운드 밸런스를 맞출 수 있습니다.
+                        색보정과 디졸브·교차 디졸브 등의 전환 효과를 사용해 원하는 분위기의 영상 톤을 구현할 수 있습니다."
+                        data-icon="img/Pr_Icon.png"></div>
+                    <div
+                        class="constellation-star constellation-star--large"
+                        style="top: 35%; left: 38%;"
+                        data-skill="Adobe Photoshop"
+                        data-icon="img/Ps_Icon.png"
+                        data-desc="클리핑 마스크·블렌딩 모드를 활용해 도형 안 이미지 삽입과 다양한 시각적 분위기 연출이 가능합니다.
+                        누끼 추출 후 자연스러운 합성과 색감 보정을 통해 완성도를 높일 수 있습니다.
+                        스팟 복구·복제 도장·픽셀 유동화를 활용해 인물 자연스럽게 보정할 수 있습니다."></div>
+                    <div
+                        class="constellation-star constellation-star--small"
+                        style="top: 39%; left: 43%;"></div>
+
+                    <div
+                        class="constellation-star constellation-star--small"
+                        style="top: 42%; left: 45%;"></div>
+
+                    <div
+                        class="constellation-star constellation-star--small"
+                        style="top: 45%; left: 47%;"></div>
+                    <div
+                        class="constellation-star constellation-star--small"
+                        style="top: 48%; left: 48%;"></div>
+                    <div
+                        class="constellation-star constellation-star--large"
+                        style="top: 55%; left: 53%;"
+                        data-skill="Adobe After Effects"
+                        data-desc="그래픽 요소에 위치·회전·크기 키프레임을 적용해 기본 모션 애니메이션을 제작할 수 있습니다.
+                        마스크와 트래킹 기능을 활용해 특정 영역만 노출하거나 움직이는 대상에 효과를 부여할 수 있습니다.
+                        텍스트 애니메이션, 경로를 따른 모션, 카메라 이동 등 다양한 연출을 구현할 수 있습니다.
+                        3D 레이어와 카메라를 활용한 기본적인 입체 모션 작업도 수행할 수 있습니다."
+                        data-icon="img/Ae_Icon.png"></div>
+                    <div
+                        class="constellation-star constellation-star--large"
+                        style="top: 65%; left: 45%;"
+                        data-skill="Unity"
+                        data-desc="VR의 씬 구조 설계부터 플레이어와의 기본 상호작용까지 하나의 프로젝트를 완성할 수 있습니다.
+                        모듈화 및 객체지향 C# 스크립트로 게임의 기본 로직을 구현할 수 있습니다.
+                        Collider·Rigidbody·Trigger 등 물리 요소를 활용해 충돌 및 상호작용을 제어할 수 있습니다.
+                        Canvas 기반 UI와 XR Interaction Toolkit을 이용해 VR 환경에서 동작하는 인터페이스를 구성해 본 경험이 있습니다."
+                        data-icon="img/Unity_Icon.png"></div>
+                    <div
+                        class="constellation-star constellation-star--large"
+                        style="top: 60%; left: 65%;"
+                        data-skill="Adobe Illustrator"
+                        data-desc="펜 툴과 베지어 곡선을 활용해 다양한 형태의 벡터 일러스트를 제작할 수 있습니다.
+                        기본적인 레이아웃 구성 및 디자인 작업을 수행할 수 있습니다.
+                        패스파인더를 사용한 오브젝트 형태 편집(합치기·빼기·나누기 등)이 가능합니다."
+                        data-icon="img/Ai_Icon.png"></div>
+
+                    <div
+                        class="constellation-star constellation-star--small"
+                        style="top:78%; left:50%;"></div>
+                    <div
+                        class="constellation-star constellation-star--small"
+                        style="top: 72%; left: 68%;"></div>
+                    <div
+                        class="constellation-star constellation-star--large"
+                        style="top: 75%; left: 67%;"
+                        data-skill="Figma"
+                        data-desc="Auto Layout과 컴포넌트 기반의 화면 설계를 할 수 있습니다.
+                        Prototype 기능을 활용해 사용자 흐름을 시각화할 수 있습니다.
+                        Smart Animate를 활용한 간단한 UI 인터랙션 구현이 가능합니다."
+                        data-icon="img/Figma_Icon.png"></div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- 툴팁 -->
+        <div class="custom-tooltip">
+            <div class="tooltip-inner">
+                <img class="tooltip-logo" src="" alt="Tool Logo">
+                <div class="tooltip-info">
+                    <h4 class="tooltip-title"></h4>
+                    <p class="tooltip-desc"></p>
+                </div>
+            </div>
+        </div>
+
+<section id="spectrum-radio" class="section section--radio">
+  <div class="section-header">
+    <h2 class="section-title">Section 3 · Spectrum Radio</h2>
+  </div>
+
+  <div class="panel radio-panel">
+
+    <!-- 카드 1 -->
+    <article class="radio-card">
+      <div class="radio-inner">
+        <div class="radio-front">
+          <img src="img/Drowning_front.png" alt="Drowning Info">
+        </div>
+        <div class="radio-spine"></div>
+        <div class="radio-back">
+          <div class="radio-cover">
+            <img src="img/Drowning.png" alt="Drowning">
+          </div>
+          <div class="radio-meta"><span>Drowning</span></div>
+          <div class="radio-controls"><span>▶</span><span>II</span></div>
+          <div class="radio-wave"></div>
+        </div>
+      </div>
+    </article>
+
+    <!-- 카드 2 -->
+    <article class="radio-card">
+      <div class="radio-inner">
+        <div class="radio-front">
+          <img src="img/Lilac_front.png" alt="Lilac Info">
+        </div>
+        <div class="radio-spine"></div>
+        <div class="radio-back">
+          <div class="radio-cover">
+            <img src="img/Lilac.png" alt="Lilac">
+          </div>
+          <div class="radio-meta"><span>Lilac</span></div>
+          <div class="radio-controls"><span>▶</span><span>II</span></div>
+          <div class="radio-wave"></div>
+        </div>
+      </div>
+    </article>
+
+    <!-- 카드 3 -->
+    <article class="radio-card">
+      <div class="radio-inner">
+        <div class="radio-front">
+          <img src="img/BlueValentine_front.png" alt="BlueValentine Info">
+        </div>
+        <div class="radio-spine"></div>
+        <div class="radio-back">
+          <div class="radio-cover">
+            <img src="img/BlueValentine.png" alt="BlueValentine">
+          </div>
+          <div class="radio-meta"><span>BlueValentine</span></div>
+          <div class="radio-controls"><span>▶</span><span>II</span></div>
+          <div class="radio-wave"></div>
+        </div>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+
+
+        <!-- SECTION 4: Sky Window -->
+        <section id="sky-window" class="section section--sky">
+            <div class="section-header">
+                <h2 class="section-title">Section 4 · Sky Window</h2>
+            </div>
+
+            <div class="panel sky-panel">
+                <div class="cloud-layer">
+                    <div class="cloud">
+                        <canvas class="mask"></canvas>
+                        <img src="img/cloud_1.png"/>
+                    </div>
+                    <div class="cloud">
+                        <canvas class="mask"></canvas>
+                        <img src="img/cloud_2.png"/>
+                    </div>
+                    <div class="cloud">
+                        <canvas class="mask"></canvas>
+                        <img src="img/cloud_5.png"/>
+                    </div>
+                    <div class="cloud">
+                        <canvas class="mask"></canvas>
+                        <img src="img/cloud_5.png"/>
+                    </div>
+                    <div class="cloud">
+                        <canvas class="mask"></canvas>
+                        <img src="img/cloud_4.png"/>
+                    </div>
+                    <div class="cloud">
+                        <canvas class="mask"></canvas>
+                        <img src="img/cloud_3.png"/>
+                    </div>
+                    <div class="cloud">
+                        <canvas class="mask"></canvas>
+                        <img src="img/cloud_2.png"/>
+                    </div>
+                    <div class="cloud">
+                        <canvas class="mask"></canvas>
+                        <img src="img/cloud_1.png"/>
+                    </div>
+                    <div class="cloud">
+                        <canvas class="mask"></canvas>
+                        <img src="img/cloud_3.png"/>
+                    </div>
+                    <div class="cloud">
+                        <canvas class="mask"></canvas>
+                        <img src="img/cloud_4.png"/>
+                    </div>
+                    <div class="cloud">
+                        <canvas class="mask"></canvas>
+                        <img src="img/cloud_3.png"/>
+                    </div>
+                    <div class="cloud">
+                        <canvas class="mask"></canvas>
+                        <img src="img/cloud_4.png"/>
+                    </div>
+                    <div class="cloud">
+                        <canvas class="mask"></canvas>
+                        <img src="img/cloud_5.png"/>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 5: Aurora Profile -->
+
+        <section id="aurora-emotion" class="section section--aurora">
+            <div class="section-header">
+                <h2 class="section-title">Section 5 · AURORA EMOTION</h2>
+            </div>
+
+            <div class="panel constellation-panel">
+                <div class="colour-1"></div>
+                <div class="colour-2"></div>
+                <div class="colour-3"></div>
+
+                <div class="scoreArea">
+                    <h3>Pick 3 Aurora Colors</h3>
+
+                    <!-- 팔레트 프리셋 -->
+                    <div class="palette" id="palette">
+                        <div class="swatch" style="background:#505CE6"></div>
+                        <div class="swatch" style="background:#271198"></div>
+                        <div class="swatch" style="background:#224E75"></div>
+                        <div class="swatch" style="background:#4F239E"></div>
+                        <div class="swatch" style="background:#F5F5F5"></div>
+                    </div>
+
+                    <!-- 사용자 직접 선택 팔레트 -->
+                    <h4>Change Color</h4>
+                    <div class="color-pickers">
+                        <label>Color 1
+                            <input type="color" id="color1" value="#9A906A"></label>
+                        <label>Color 2
+                            <input type="color" id="color2" value="#A9787A"></label>
+                        <label>Color 3
+                            <input type="color" id="color3" value="#889E9D"></label>
+                    </div>
+
+                    <button type="button" class="btn_submit">Show Aurora</button>
+                </div>
+            </div>
+
+        </section>
+    </main>
+
+<footer class="site-footer">
+  <p>© 2025 wonyoung. All rights reserved.</p>
+</footer>
+    <script src="script.js"></script>
+</body>
+</html>
